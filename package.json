@@ -1,0 +1,1 @@
+{"name":"ed25519-3l-offline-demo","version":"1.0.0","private":true,"type":"module","engines":{"node":">=20"},"scripts":{"start":"node offline_3L_demo.mjs"}}
